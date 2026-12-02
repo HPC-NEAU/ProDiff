@@ -22,12 +22,19 @@ pip install -r requirements.txt
 
 ## Data Preparation
 
-We provide relevant datasets with protein sequence length of 128 .
+We provide relevant datasets with protein sequence length of 128.
 
 1. `swiss_onehot_and_feature_128.pt`: Contains the one-hot encoded protein sequences and the corresponding physicochemical properties of the protein sequences.
 2. `swiss_text_128.csv`: Contains the protein sequences along with their textual descriptions.
 
-You can download these datasets from the [Hugging Face Model Page](https://huggingface.co/sanyier312/PhysChemDiff/tree/main).And then place them in the `data` folder of this repository.
+You can download these datasets from the [Hugging Face Model Page](https://huggingface.co/sanyier312/PhysChemDiff/tree/main). Then place them in the `data` folder of this repository.
+
+---
+
+### Datasets & Structural Evaluations
+- The Swiss-Prot dataset is publicly available at [UniProtKB](https://www.uniprot.org/uniprotkb).
+- The ProtSemantic dataset built by us is available at [Hugging Face](https://huggingface.co/sanyier312/PhysChemDiff/tree/main).
+- Structural evaluations were performed using [AlphaFold3](https://github.com/google-deepmind/alphafold3) and [Foldseek](https://github.com/steineggerlab/foldseek).
 
 ---
 
