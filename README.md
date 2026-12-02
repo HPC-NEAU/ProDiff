@@ -29,7 +29,6 @@ We provide relevant datasets with protein sequence length of 128.
 
 You can download these datasets from the [Hugging Face Model Page](https://huggingface.co/sanyier312/PhysChemDiff/tree/main). Then place them in the `data` folder of this repository.
 
----
 
 ### Datasets & Structural Evaluations
 - The Swiss-Prot dataset is publicly available at [UniProtKB](https://www.uniprot.org/uniprotkb).
